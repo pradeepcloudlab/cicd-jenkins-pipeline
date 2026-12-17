@@ -11,8 +11,8 @@ pipeline {
     }
 
     environment {
-        DOCKER_IMAGE = 'YOUR_DOCKERHUB_USERNAME/cicd-python-app'
-        DEPLOY_HOST = 'YOUR_DEPLOYMENT_PRIVATE_IP'
+        DOCKER_IMAGE = 'pradeepydv90/cicd-python-app'
+        DEPLOY_HOST = '172.31.12.234'
     }
 
     stages {
@@ -28,7 +28,7 @@ pipeline {
                         branches: [[name: '*/main']],
 
                         userRemoteConfigs: [[
-                            url: 'https://github.com/YOUR_GITHUB_USERNAME/cicd-python-app.git',
+                            url: 'https://github.com/pradeepcloudlab/cicd-python-app.git',
                             credentialsId: 'github-app-repo'
                         ]]
                     ])
